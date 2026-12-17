@@ -17,7 +17,7 @@
 
 | Progetto | Descrizione |
 |---|---|
-| **Albo Pretorio per WordPress** | Plugin WordPress per le **Pubbliche Amministrazioni**: pubblicazione degli atti all'albo pretorio online, con **calcolo automatico dei giorni di pubblicazione** e **stampa della relata di pubblicazione**. **Personalizzabile** da ogni ente in base al proprio sito (intestazione, stemma, dati dell'ente) e ai propri amministratori e responsabili (firmatari della relata, utenti abilitati alla pubblicazione). *(in arrivo su questo profilo)* |
+| **[Albo Pretorio per WordPress](pa-albo-pretorio/)** · v2.4.0 | Plugin WordPress per le **Pubbliche Amministrazioni**: pubblicazione degli atti all'albo pretorio online, con **calcolo automatico dei giorni di pubblicazione** e **stampa della relata di pubblicazione**. **Personalizzabile** da ogni ente in base al proprio sito (intestazione, stemma, dati dell'ente) e ai propri amministratori e responsabili (firmatari della relata, utenti abilitati alla pubblicazione). <br>📦 [Scarica il plugin (.zip)](https://github.com/TANO82D/TANO82D/raw/main/pa-albo-pretorio.zip) · 📖 [Istruzioni](pa-albo-pretorio/) |
 
 ### 🛠️ Strumenti che uso
 
