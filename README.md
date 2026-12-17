@@ -19,6 +19,10 @@
 |---|---|
 | **[Albo Pretorio per WordPress](pa-albo-pretorio/)** · v2.4.0 | Plugin WordPress per le **Pubbliche Amministrazioni**: pubblicazione degli atti all'albo pretorio online, con **calcolo automatico dei giorni di pubblicazione** e **stampa della relata di pubblicazione**. **Personalizzabile** da ogni ente in base al proprio sito (intestazione, stemma, dati dell'ente) e ai propri amministratori e responsabili (firmatari della relata, utenti abilitati alla pubblicazione). <br>📦 [Scarica il plugin (.zip)](https://github.com/TANO82D/TANO82D/raw/main/pa-albo-pretorio.zip) · 📖 [Istruzioni](pa-albo-pretorio/) |
 
+<p align="center"><a href="pa-albo-pretorio/"><img src="pa-albo-pretorio/img/flusso-calcolo.svg" alt="Calcolo automatico della data di ritiro" width="720"></a></p>
+
+> **Come si usa in breve:** inserisci la data di pubblicazione, **lascia vuota la data di ritiro** e salva. Il plugin calcola la fine della pubblicazione da solo: **15 giorni** per gli atti ordinari, **30** per il conto consuntivo o i giorni che imposti tu. → [Guida completa](pa-albo-pretorio/)
+
 ### 🛠️ Strumenti che uso
 
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat&logo=windows&logoColor=white)
