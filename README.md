@@ -17,7 +17,7 @@
 
 | Progetto | Descrizione |
 |---|---|
-| **[Albo Pretorio per WordPress](https://github.com/TANO82D/pa-albo-pretorio)** · v2.4.0 | Plugin WordPress per le **Pubbliche Amministrazioni**: pubblicazione degli atti all'albo pretorio online, con **calcolo automatico dei giorni di pubblicazione** e **stampa della relata di pubblicazione**. **Personalizzabile** da ogni ente in base al proprio sito (intestazione, stemma, dati dell'ente) e ai propri amministratori e responsabili (firmatari della relata, utenti abilitati alla pubblicazione). <br>📦 [Scarica il plugin (.zip)](https://github.com/TANO82D/pa-albo-pretorio/raw/main/pa-albo-pretorio.zip) · 📖 [Istruzioni](https://github.com/TANO82D/pa-albo-pretorio) |
+| **[Albo Pretorio per WordPress](https://github.com/TANO82D/pa-albo-pretorio)** · v2.5.0 | Plugin WordPress per le **Pubbliche Amministrazioni**: pubblicazione degli atti all'albo pretorio online, con **calcolo automatico dei giorni di pubblicazione**, **proroga per interruzione del servizio**, **annullamento degli atti**, **relata e avviso di pubblicazione** stampabili con **impronta SHA-256** dei documenti, **albo corrente e storico**. **Personalizzabile** da ogni ente in base al proprio sito (intestazione, stemma, dati dell'ente) e ai propri amministratori e responsabili (firmatari della relata, utenti abilitati alla pubblicazione). <br>📦 [Scarica il plugin (.zip)](https://github.com/TANO82D/pa-albo-pretorio/raw/main/pa-albo-pretorio.zip) · 📖 [Istruzioni](https://github.com/TANO82D/pa-albo-pretorio) |
 
 <p align="center"><a href="https://github.com/TANO82D/pa-albo-pretorio"><img src="https://github.com/TANO82D/pa-albo-pretorio/raw/main/img/flusso-calcolo.svg" alt="Calcolo automatico della data di ritiro" width="720"></a></p>
 
