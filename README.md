@@ -10,13 +10,14 @@
 
 - **Gestione CED** di un ente locale: reti, postazioni, server e assistenza agli uffici
 - **Digitalizzazione degli atti amministrativi**: albo pretorio online, pubblicazioni, trasparenza
-- **Sviluppo di plugin e piccoli strumenti** per automatizzare le attività ripetitive degli uffici comunali
+- **Sviluppo di plugin WordPress per le Pubbliche Amministrazioni**, a partire dall'albo pretorio online
+- **Piccoli strumenti** per automatizzare le attività ripetitive degli uffici comunali
 
 ### 🚀 Progetti in evidenza
 
 | Progetto | Descrizione |
 |---|---|
-| **Plugin Albo Pretorio** | Pubblicazione degli atti all'albo pretorio online, con **calcolo automatico dei giorni di pubblicazione** e **stampa della relata di pubblicazione**. **Personalizzabile** da ogni ente in base al proprio sito (intestazione, stemma, dati dell'ente) e ai propri amministratori e responsabili (firmatari della relata, utenti abilitati alla pubblicazione). *(in arrivo su questo profilo)* |
+| **Albo Pretorio per WordPress** | Plugin WordPress per le **Pubbliche Amministrazioni**: pubblicazione degli atti all'albo pretorio online, con **calcolo automatico dei giorni di pubblicazione** e **stampa della relata di pubblicazione**. **Personalizzabile** da ogni ente in base al proprio sito (intestazione, stemma, dati dell'ente) e ai propri amministratori e responsabili (firmatari della relata, utenti abilitati alla pubblicazione). *(in arrivo su questo profilo)* |
 
 ### 🛠️ Strumenti che uso
 
