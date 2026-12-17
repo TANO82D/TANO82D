@@ -17,11 +17,11 @@
 
 | Progetto | Descrizione |
 |---|---|
-| **[Albo Pretorio per WordPress](https://github.com/TANO82D/pa-albo-pretorio)** · v2.5.0 | Plugin WordPress per le **Pubbliche Amministrazioni**: pubblicazione degli atti all'albo pretorio online, con **calcolo automatico dei giorni di pubblicazione**, **proroga per interruzione del servizio**, **annullamento degli atti**, **relata e avviso di pubblicazione** stampabili con **impronta SHA-256** dei documenti, **albo corrente e storico**. **Personalizzabile** da ogni ente in base al proprio sito (intestazione, stemma, dati dell'ente) e ai propri amministratori e responsabili (firmatari della relata, utenti abilitati alla pubblicazione). <br>📦 [Scarica il plugin (.zip)](https://github.com/TANO82D/pa-albo-pretorio/raw/main/pa-albo-pretorio.zip) · 📖 [Istruzioni](https://github.com/TANO82D/pa-albo-pretorio) |
+| **[Albo Pretorio per WordPress](https://github.com/TANO82D/pa-albo-pretorio)** · v2.6.0 | Plugin WordPress per le **Pubbliche Amministrazioni**: pubblicazione degli atti all'albo pretorio online, con **caricamento degli atti e pubblicazione programmata**, **calcolo automatico dei giorni di pubblicazione** in **ora italiana**, **proroga per interruzione del servizio**, **annullamento degli atti**, **relata e avviso di pubblicazione** stampabili con **impronta SHA-256** dei documenti, **albo corrente e storico**. **Personalizzabile** da ogni ente in base al proprio sito (intestazione, stemma, dati dell'ente) e ai propri amministratori e responsabili (firmatari della relata, utenti abilitati alla pubblicazione). <br>📦 [Scarica il plugin (.zip)](https://github.com/TANO82D/pa-albo-pretorio/raw/main/pa-albo-pretorio.zip) · 📖 [Istruzioni](https://github.com/TANO82D/pa-albo-pretorio) |
 
 <p align="center"><a href="https://github.com/TANO82D/pa-albo-pretorio"><img src="https://github.com/TANO82D/pa-albo-pretorio/raw/main/img/flusso-calcolo.svg" alt="Calcolo automatico della data di ritiro" width="720"></a></p>
 
-> **Come si usa in breve:** inserisci la data di pubblicazione, **lascia vuota la data di ritiro** e salva. Il plugin calcola la fine della pubblicazione da solo: **15 giorni** per gli atti ordinari, **30** per il conto consuntivo o i giorni che imposti tu. → [Guida completa](https://github.com/TANO82D/pa-albo-pretorio)
+> **Come si usa in breve:** carica l'atto da *Albo Pretorio › Nuovo atto* (anche con data futura: comparirà da solo quel giorno) oppure inserisci la data di pubblicazione in tabella, **lascia vuota la data di ritiro** e salva. Il plugin calcola la fine della pubblicazione da solo: **15 giorni** per gli atti ordinari, **30** per il conto consuntivo o i giorni che imposti tu. → [Guida completa](https://github.com/TANO82D/pa-albo-pretorio)
 
 ### 🛠️ Strumenti che uso
 
